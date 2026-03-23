@@ -1,0 +1,212 @@
+1
+00:00:00,033 --> 00:00:04,471
+The general idea of unit testing is that we want to make sure that
+
+2
+00:00:04,471 --> 00:00:05,872
+Something's true.
+
+3
+00:00:05,872 --> 00:00:10,143
+So we're checking to see if a certain condition is met.
+
+4
+00:00:10,276 --> 00:00:14,280
+If so, the test passes and we can move on to the next one.
+
+5
+00:00:14,481 --> 00:00:17,784
+If not, we're making changes to our software.
+
+6
+00:00:17,817 --> 00:00:22,756
+And we continue until the test is passed.
+
+7
+00:00:23,023 --> 00:00:25,625
+But what exactly are we testing?
+
+8
+00:00:26,092 --> 00:00:30,663
+This leads me to my great checklist of tests you'll find on my GitHub.
+
+9
+00:00:30,930 --> 00:00:35,235
+I'll explain and show you most of the points in the list, so please,
+
+10
+00:00:35,235 --> 00:00:38,738
+use time stamps to skip what you already know.
+
+11
+00:00:39,172 --> 00:00:42,776
+The first thing we're testing is the existence of elements.
+
+12
+00:00:43,043 --> 00:00:45,045
+Is it real or not?
+
+13
+00:00:45,345 --> 00:00:49,282
+Or alternatively, can I access this element when I need it?
+
+14
+00:00:49,549 --> 00:00:52,852
+At this stage, we're not interested in content.
+
+15
+00:00:53,053 --> 00:00:56,823
+What matters is whether our classes, functions, resources
+
+16
+00:00:56,823 --> 00:00:59,726
+or other software components exist.
+
+17
+00:01:00,093 --> 00:01:01,694
+Let's see an example.
+
+18
+00:01:01,694 --> 00:01:05,899
+We will change the name of our test to the test_there is an application.
+
+19
+00:01:06,199 --> 00:01:08,435
+How do you find out if there's anything?
+
+20
+00:01:08,835 --> 00:01:11,404
+We're just checking to see if there's a "None."
+
+21
+00:01:11,671 --> 00:01:16,142
+It means there's no data or nothing.
+
+22
+00:01:16,443 --> 00:01:19,579
+And we'll use the "self" command.
+
+23
+00:01:19,913 --> 00:01:24,584
+In the notation camel case.
+
+24
+00:01:24,784 --> 00:01:27,720
+As you may have guessed, the command will take
+
+25
+00:01:27,720 --> 00:01:32,392
+our application as an argument, but how exactly do we refer to our application?
+
+26
+00:01:32,859 --> 00:01:37,564
+So we go back to the my_app.py file and go below.
+
+27
+00:01:37,797 --> 00:01:40,800
+We're looking for a command to run our application,
+
+28
+00:01:40,800 --> 00:01:44,471
+which is usually at the end of the file,
+
+29
+00:01:44,471 --> 00:01:47,740
+mounted in if __name__=__main___.
+
+30
+00:01:47,974 --> 00:01:52,212
+In our case, we run the application using Pythagoras.run.
+
+31
+00:01:52,412 --> 00:01:56,015
+We quickly copy the Pythagoras so that we don't write again.
+
+32
+00:01:56,316 --> 00:01:58,518
+and in the test file.
+
+33
+00:01:58,518 --> 00:02:02,722
+We create a local variable in the first test called
+
+34
+00:02:03,256 --> 00:02:06,826
+We assign it to .my_app.Pythagoras.
+
+35
+00:02:07,093 --> 00:02:10,263
+Remember, that by importing my_apps,
+
+36
+00:02:10,263 --> 00:02:14,701
+we have to give the "my_app" before "Pythagoras."
+
+37
+00:02:15,735 --> 00:02:17,070
+Let's print quickly
+
+38
+00:02:17,070 --> 00:02:20,106
+It's below to take a look.
+
+39
+00:02:20,874 --> 00:02:25,011
+Finally, we hand him over to Assercia.
+
+40
+00:02:25,145 --> 00:02:26,312
+And here it is.
+
+41
+00:02:26,312 --> 00:02:27,747
+Great app.
+
+42
+00:02:27,747 --> 00:02:28,681
+Now we write it down.
+
+43
+00:02:28,681 --> 00:02:31,451
+We're running fast in Python.
+
+44
+00:02:31,484 --> 00:02:35,421
+Okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay, okay.
+
+45
+00:02:35,455 --> 00:02:38,224
+We ran one test, and we hit him.
+
+46
+00:02:38,224 --> 00:02:40,160
+Great.
+
+47
+00:02:40,160 --> 00:02:42,595
+We have printed the object
+
+48
+00:02:43,396 --> 00:02:46,099
+She doesn't tell us much, but she does.
+
+49
+00:02:46,399 --> 00:02:47,100
+Great.
+
+50
+00:02:47,100 --> 00:02:49,802
+Now we know how to test the existence of classes.
+
+51
+00:02:49,969 --> 00:02:52,939
+We can go to other elements of the checklist.
+
+52
+00:02:52,939 --> 00:02:56,042
+For example UI elements, also known
+
+53
+00:02:56,042 --> 00:03:08,821
+as widgets.
+

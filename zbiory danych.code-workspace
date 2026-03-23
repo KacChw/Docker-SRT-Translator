@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "zbiory danych",
+			"path": "../../Downloads/Walidacja_danych/zbiory danych"
+		},
+		{
+			"name": "R",
+			"path": "../R"
+		}
+	]
+}

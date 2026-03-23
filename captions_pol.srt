@@ -1,0 +1,233 @@
+1
+00:00:00,033 --> 00:00:04,471
+Ogólna idea testów jednostkowych
+polega na tym, że chcemy upewnić się, że
+
+2
+00:00:04,471 --> 00:00:05,872
+coś jest prawdą.
+
+3
+00:00:05,872 --> 00:00:10,143
+Sprawdzamy więc,
+czy pewien warunek jest spełniony.
+
+4
+00:00:10,276 --> 00:00:14,280
+Jeśli tak, test przechodzi
+i możemy przejść do następnego.
+
+5
+00:00:14,481 --> 00:00:17,784
+Jeśli nie,
+wprowadzamy zmiany w naszym oprogramowaniu
+
+6
+00:00:17,817 --> 00:00:22,756
+i kontynuujemy je, aż test zostanie zaliczony.
+
+7
+00:00:23,023 --> 00:00:25,625
+Ale co dokładnie testujemy?
+
+8
+00:00:26,092 --> 00:00:30,663
+To prowadzi mnie do mojej świetnej listy kontrolnej testów,
+którą znajdziesz na moim GitHubie.
+
+9
+00:00:30,930 --> 00:00:35,235
+Wyjaśnię i pokażę większość punktów listy, więc proszę,
+
+10
+00:00:35,235 --> 00:00:38,738
+korzystaj ze znaczników czasu, aby pominąć
+to, co już znasz.
+
+11
+00:00:39,172 --> 00:00:42,776
+Pierwszą rzeczą, którą testujemy,
+jest istnienie elementów.
+
+12
+00:00:43,043 --> 00:00:45,045
+Czy istnieje, czy nie?
+
+13
+00:00:45,345 --> 00:00:49,282
+Albo alternatywnie,
+czy mogę uzyskać dostęp do tego elementu, gdy go potrzebuję?
+
+14
+00:00:49,549 --> 00:00:52,852
+Na tym etapie
+nie interesuje nas zawartość.
+
+15
+00:00:53,053 --> 00:00:56,823
+Liczy się tylko,
+czy nasze klasy, funkcje, zasoby
+
+16
+00:00:56,823 --> 00:00:59,726
+lub inne elementy oprogramowania istnieją.
+
+17
+00:01:00,093 --> 00:01:01,694
+Zobaczmy przykład.
+
+18
+00:01:01,694 --> 00:01:05,899
+Zmienimy nazwę naszego testu na test_istnieje_aplikacja.
+
+19
+00:01:06,199 --> 00:01:08,435
+Jak sprawdzić, czy coś istnieje?
+
+20
+00:01:08,835 --> 00:01:11,404
+Po prostu sprawdzamy, czy nie jest `None`.
+
+21
+00:01:11,671 --> 00:01:16,142
+`None` oznacza brak danych
+lub po prostu nic.
+
+22
+00:01:16,443 --> 00:01:19,579
+Do tego użyjemy polecenia `self`.
+
+23
+00:01:19,913 --> 00:01:24,584
+`assert is not None` w notacji camel case.
+
+24
+00:01:24,784 --> 00:01:27,720
+Jak zapewne się domyślasz,
+polecenie przyjmie
+
+25
+00:01:27,720 --> 00:01:32,392
+naszą aplikację jako argument,
+ale jak dokładnie odnieść się do naszej aplikacji?
+
+26
+00:01:32,859 --> 00:01:37,564
+Wracamy więc do pliku my_app.py i przechodzimy niżej.
+
+27
+00:01:37,797 --> 00:01:40,800
+Szukamy polecenia
+uruchamiającego naszą aplikację,
+
+28
+00:01:40,800 --> 00:01:44,471
+które zwykle znajduje się
+na samym końcu pliku,
+
+29
+00:01:44,471 --> 00:01:47,740
+oprawione w
+if __name__ == "__main__".
+
+30
+00:01:47,974 --> 00:01:52,212
+W naszym przypadku uruchamiamy aplikację
+za pomocą Pythagoras.run.
+
+31
+00:01:52,412 --> 00:01:56,015
+Szybko kopiujemy `Pythagoras`,
+żeby nie pisać ponownie
+
+32
+00:01:56,316 --> 00:01:58,518
+i w pliku testowym.
+
+33
+00:01:58,518 --> 00:02:02,722
+Tworzymy zmienną lokalną w pierwszym teście o nazwie `app`.
+
+34
+00:02:03,256 --> 00:02:06,826
+Przypisujemy ją do `my_app.Pythagoras`.
+
+35
+00:02:07,093 --> 00:02:10,263
+Pamiętaj, że importując `my_app`,
+
+36
+00:02:10,263 --> 00:02:14,701
+musimy podać `my_app` przed `Pythagoras`.
+
+37
+00:02:15,735 --> 00:02:17,070
+Szybko wydrukujmy
+
+38
+00:02:17,070 --> 00:02:20,106
+go poniżej,
+żeby rzucić okiem.
+
+39
+00:02:20,874 --> 00:02:25,011
+Na koniec przekazujemy go do asercji.
+
+40
+00:02:25,145 --> 00:02:26,312
+I oto jest.
+
+41
+00:02:26,312 --> 00:02:27,747
+Super aplikacja.
+
+42
+00:02:27,747 --> 00:02:28,681
+Teraz zapisujemy.
+
+43
+00:02:28,681 --> 00:02:31,451
+Uruchamiamy szybko w Pythonie.
+
+44
+00:02:31,484 --> 00:02:35,421
+"python my_app.py" i super.
+
+45
+00:02:35,455 --> 00:02:38,224
+Przeprowadziliśmy jeden test i zaliczyliśmy go.
+
+46
+00:02:38,224 --> 00:02:40,160
+Świetnie. OK.
+
+47
+00:02:40,160 --> 00:02:42,595
+Wydrukowaliśmy obiekt `app`, który
+
+48
+00:02:43,396 --> 00:02:46,099
+nie mówi nam wiele,
+ale tak wygląda.
+
+49
+00:02:46,399 --> 00:02:47,100
+Super.
+
+50
+00:02:47,100 --> 00:02:49,802
+Teraz wiemy, jak testować
+istnienie klas.
+
+51
+00:02:49,969 --> 00:02:52,939
+Możemy przejść do innych
+elementów listy kontrolnej.
+
+52
+00:02:52,939 --> 00:02:56,042
+Na przykład elementy UI, znane również
+
+53
+00:02:56,042 --> 00:03:08,821
+jako widgety.
